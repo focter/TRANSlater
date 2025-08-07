@@ -27,8 +27,8 @@ google2ocr = {
 }
 
 # 百度翻译API配置 - 请替换为您自己的APP ID和密钥
-BAIDU_APP_ID = "20250203002264712"
-BAIDU_SECRET_KEY = "exRglAbOHJhZBWaoPTSK"
+BAIDU_APP_ID = "#"
+BAIDU_SECRET_KEY = "#"
 
 # 百度语言代码 → 中文显示名
 lang_name_map = {
