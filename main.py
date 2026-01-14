@@ -9,7 +9,7 @@ from PyQt5.QtCore import Qt, QRect, QPoint, QSize, QTimer
 from PyQt5.QtGui import QPainter, QColor, QGuiApplication, QPixmap
 import keyboard
 
-pytesseract.pytesseract.tesseract_cmd = r"C:\Users\TJFOSH\AppData\Local\Programs\Tesseract-OCR\tesseract.exe"
+pytesseract.pytesseract.tesseract_cmd = r"\tesseract.exe"
 
 # 支持的 OCR 语言
 ocr_langs = ["eng", "chi_sim", "jpn", "fra", "deu"]
